@@ -1,0 +1,962 @@
+[
+  {
+    "file": "01_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1001",
+      "order_date": "2026-10-04",
+      "items": [
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 15
+        },
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 6
+        },
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 24
+        }
+      ]
+    }
+  },
+  {
+    "file": "02_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1002",
+      "order_date": "2026-10-03",
+      "items": [
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  {
+    "file": "03_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1003",
+      "order_date": "2026-10-28",
+      "items": [
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 15
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 6
+        },
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 12
+        },
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "04_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Cedar Lake Academy",
+      "po_number": "PO-1004",
+      "order_date": "2026-10-04",
+      "items": [
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "05_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Oak Hollow Preschool",
+      "po_number": "PO-1005",
+      "order_date": "2026-10-10",
+      "items": [
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 6
+        },
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "06_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Stonebridge High School",
+      "po_number": "PO-1006",
+      "order_date": "2026-11-06",
+      "items": [
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 12
+        },
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 24
+        },
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "07_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Cedar Lake Academy",
+      "po_number": "PO-1007",
+      "order_date": "2026-11-09",
+      "items": [
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  {
+    "file": "08_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1008",
+      "order_date": "2026-10-24",
+      "items": [
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 12
+        },
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 12
+        },
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 12
+        },
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "09_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1009",
+      "order_date": "2026-10-29",
+      "items": [
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 15
+        },
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 6
+        },
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "10_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1010",
+      "order_date": "2026-11-29",
+      "items": [
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 10
+        },
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 6
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 6
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "11_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1011",
+      "order_date": "2026-11-08",
+      "items": [
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 15
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 10
+        },
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "12_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Stonebridge High School",
+      "po_number": "PO-1012",
+      "order_date": "2026-10-31",
+      "items": [
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "13_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Oak Hollow Preschool",
+      "po_number": "PO-1013",
+      "order_date": "2026-11-11",
+      "items": [
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  {
+    "file": "14_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1014",
+      "order_date": "2026-10-02",
+      "items": [
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 24
+        },
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 12
+        },
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "15_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Cedar Lake Academy",
+      "po_number": "PO-1015",
+      "order_date": "2026-10-04",
+      "items": [
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 24
+        }
+      ]
+    }
+  },
+  {
+    "file": "16_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1016",
+      "order_date": "2026-10-26",
+      "items": [
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 6
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 12
+        }
+      ]
+    }
+  },
+  {
+    "file": "17_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1017",
+      "order_date": "2026-11-22",
+      "items": [
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 15
+        },
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 24
+        },
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 10
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 24
+        }
+      ]
+    }
+  },
+  {
+    "file": "18_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Cedar Lake Academy",
+      "po_number": "PO-1018",
+      "order_date": "2026-10-10",
+      "items": [
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 12
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 6
+        },
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 10
+        },
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "19_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Cedar Lake Academy",
+      "po_number": "PO-1019",
+      "order_date": "2026-10-01",
+      "items": [
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 10
+        },
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "20_clean.pdf",
+    "kind": "clean",
+    "status": "approved",
+    "order": {
+      "customer_name": "Oak Hollow Preschool",
+      "po_number": "PO-1020",
+      "order_date": "2026-11-24",
+      "items": [
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 15
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 6
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  {
+    "file": "21_messy.txt",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Stonebridge High School",
+      "po_number": "PO-1021",
+      "order_date": "2026-10-31",
+      "items": [
+        {
+          "sku": null,
+          "name": "Graph Paper Pad",
+          "quantity": 10
+        },
+        {
+          "sku": null,
+          "name": "Math Manipulatives Kit",
+          "quantity": 6
+        },
+        {
+          "sku": null,
+          "name": "Safety Scissors Pack",
+          "quantity": 12
+        },
+        {
+          "sku": null,
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "22_messy.pdf",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1022",
+      "order_date": "2026-10-08",
+      "items": [
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 15
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "23_messy.txt",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Cedar Lake Academy",
+      "po_number": "PO-1023",
+      "order_date": "2026-11-06",
+      "items": [
+        {
+          "sku": null,
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "24_messy.pdf",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1024",
+      "order_date": "2026-11-09",
+      "items": [
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "25_messy.pdf",
+    "kind": "messy",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": null,
+      "order_date": "2026-11-10",
+      "items": [
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 24
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "26_messy.txt",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1026",
+      "order_date": "2026-11-24",
+      "items": [
+        {
+          "sku": null,
+          "name": "Safety Scissors Pack",
+          "quantity": 10
+        },
+        {
+          "sku": null,
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 10
+        },
+        {
+          "sku": null,
+          "name": "Graph Paper Pad",
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  {
+    "file": "27_messy.pdf",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1027",
+      "order_date": "2026-11-17",
+      "items": [
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 24
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 10
+        },
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 12
+        }
+      ]
+    }
+  },
+  {
+    "file": "28_messy.txt",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1028",
+      "order_date": "2026-11-03",
+      "items": [
+        {
+          "sku": null,
+          "name": "Math Manipulatives Kit",
+          "quantity": 12
+        }
+      ]
+    }
+  },
+  {
+    "file": "29_messy.pdf",
+    "kind": "messy",
+    "status": "approved",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1029",
+      "order_date": "2026-11-11",
+      "items": [
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 24
+        }
+      ]
+    }
+  },
+  {
+    "file": "30_messy.pdf",
+    "kind": "messy",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Oak Hollow Preschool",
+      "po_number": null,
+      "order_date": "2026-11-04",
+      "items": [
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 15
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 24
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 12
+        }
+      ]
+    }
+  },
+  {
+    "file": "31_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Stonebridge High School",
+      "po_number": "PO-1031",
+      "order_date": "2026-10-26",
+      "items": [
+        {
+          "sku": "KIT-999",
+          "name": "Robotics Kit",
+          "quantity": 12
+        },
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 12
+        }
+      ]
+    }
+  },
+  {
+    "file": "32_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1032",
+      "order_date": "2026-11-20",
+      "items": [
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 0
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 24
+        },
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 12
+        },
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "33_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Riverbend Middle School",
+      "po_number": "PO-1033",
+      "order_date": "2026-10-23",
+      "items": [
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 5000
+        },
+        {
+          "sku": "SUP-302",
+          "name": "Graph Paper Pad",
+          "quantity": 12
+        },
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "34_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Lakeshore Trading Co",
+      "po_number": "PO-1034",
+      "order_date": "2026-10-22",
+      "items": [
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 10
+        },
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 15
+        }
+      ]
+    }
+  },
+  {
+    "file": "35_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Stonebridge High School",
+      "po_number": "PO-1035",
+      "order_date": "2031-01-15",
+      "items": [
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 24
+        }
+      ]
+    }
+  },
+  {
+    "file": "36_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Northfield Learning Center",
+      "po_number": "PO-1036",
+      "order_date": "2026-11-28",
+      "items": [
+        {
+          "sku": "KIT-999",
+          "name": "Robotics Kit",
+          "quantity": 12
+        }
+      ]
+    }
+  },
+  {
+    "file": "37_bad.pdf",
+    "kind": "bad",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Stonebridge High School",
+      "po_number": "PO-1037",
+      "order_date": "2026-10-06",
+      "items": [
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 0
+        },
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 10
+        },
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 10
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 6
+        }
+      ]
+    }
+  },
+  {
+    "file": "38_duplicate.pdf",
+    "kind": "duplicate",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1001",
+      "order_date": "2026-10-04",
+      "items": [
+        {
+          "sku": "KIT-101",
+          "name": "Science Starter Kit",
+          "quantity": 15
+        },
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 6
+        },
+        {
+          "sku": "SUP-301",
+          "name": "Dry Erase Marker Set",
+          "quantity": 24
+        }
+      ]
+    }
+  },
+  {
+    "file": "39_duplicate.pdf",
+    "kind": "duplicate",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1002",
+      "order_date": "2026-10-03",
+      "items": [
+        {
+          "sku": "KIT-102",
+          "name": "Math Manipulatives Kit",
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  {
+    "file": "40_duplicate.pdf",
+    "kind": "duplicate",
+    "status": "needs_review",
+    "order": {
+      "customer_name": "Maple Grove Elementary",
+      "po_number": "PO-1003",
+      "order_date": "2026-10-28",
+      "items": [
+        {
+          "sku": "BOX-202",
+          "name": "Grade 4 Curriculum Box",
+          "quantity": 15
+        },
+        {
+          "sku": "SUP-303",
+          "name": "Safety Scissors Pack",
+          "quantity": 6
+        },
+        {
+          "sku": "BOX-201",
+          "name": "Grade 3 Curriculum Box",
+          "quantity": 12
+        },
+        {
+          "sku": "KIT-103",
+          "name": "Reading Readiness Kit",
+          "quantity": 15
+        }
+      ]
+    }
+  }
+]
