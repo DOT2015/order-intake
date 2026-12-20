@@ -1,0 +1,6 @@
+orders.example.com {
+    basic_auth {
+        demo PASTE_HASH_HERE
+    }
+    reverse_proxy review:8501
+}

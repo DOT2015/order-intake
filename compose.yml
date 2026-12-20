@@ -1,0 +1,55 @@
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: orders
+      POSTGRES_DB: orders
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports: ["127.0.0.1:5433:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U orders -h 127.0.0.1"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://orders:${POSTGRES_PASSWORD}@db:5432/orders
+    depends_on:
+      db: {condition: service_healthy}
+
+  review:
+    build: .
+    restart: unless-stopped
+    command: streamlit run review.py --server.address 0.0.0.0 --server.headless true
+    env_file: .env
+    environment:
+      HOME: /tmp
+      API_URL: http://api:8000
+    depends_on: [api]
+
+  n8n:
+    image: docker.n8n.io/n8nio/n8n
+    restart: unless-stopped
+    ports: ["127.0.0.1:5678:5678"]
+    volumes: ["n8ndata:/home/node/.n8n"]
+
+  caddy:
+    image: caddy:2
+    profiles: ["live"]
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+
+volumes:
+  pgdata:
+  n8ndata:
+  caddydata:

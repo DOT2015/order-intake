@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+psycopg[binary]
+pydantic
+anthropic
+pypdf
+python-multipart
+python-dotenv
+streamlit
+requests
+reportlab
+pillow
+pytest
