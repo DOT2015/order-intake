@@ -17,6 +17,7 @@ services:
 
   api:
     build: .
+    ports: ["127.0.0.1:8000:8000"]
     restart: unless-stopped
     env_file: .env
     environment:
@@ -26,6 +27,7 @@ services:
 
   review:
     build: .
+    ports: ["127.0.0.1:8501:8501"]
     restart: unless-stopped
     command: streamlit run review.py --server.address 0.0.0.0 --server.headless true
     env_file: .env
