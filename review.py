@@ -52,5 +52,7 @@ for o in orders:
                     st.rerun()
                 st.error(r.json()["detail"])
             if reject.button("Reject", key=f"r{n}"):
-                requests.post(f"{API}/orders/{n}/reject", headers=HEADERS, timeout=30)
-                st.rerun()
+                r = requests.post(f"{API}/orders/{n}/reject", headers=HEADERS, timeout=30)
+                if r.ok:
+                    st.rerun()
+                st.error(r.json()["detail"])
