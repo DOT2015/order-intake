@@ -1,0 +1,15 @@
+
+holdout: 20/20 orders fully correct
+  clean      10/10
+  messy      5/5
+  bad        3/3
+  duplicate  2/2
+  customer   20/20
+  po         20/20
+  date       20/20
+  items      20/20
+  routing    20/20
+Wrong orders approved automatically: 0 []
+Median AI time: 957 ms
+Estimated cost per order: $0.00017
+
