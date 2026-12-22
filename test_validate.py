@@ -42,3 +42,32 @@ def test_name_is_used_when_there_is_no_code():
 ])
 def test_problem_is_flagged(changes, code):
     assert check(**changes)[1] == [code]
+
+
+@pytest.mark.parametrize("sku", [None, "KIT-101"])
+def test_plural_name_is_accepted(sku):
+    assert check(sku=sku, name="Science Starter Kits")[1] == []
+
+
+def test_plural_boxes_match_the_right_grade():
+    boxes = [{"id": g, "sku": f"BOX-{g}", "name": f"Grade {g} Curriculum Box", "max_qty": 100}
+             for g in (3, 4)]
+    order = Order(customer_name="Maple Grove Elementary", po_number="PO-1",
+                  order_date="2026-12-01",
+                  items=[Item(sku=None, name="Grade 3 Curriculum Boxes", quantity=5)])
+    clean, issues = validate(order, CUSTOMERS, boxes, set(), TODAY)
+    assert issues == [] and clean["items"][0]["product_id"] == 3
+
+
+def test_unknown_plural_is_still_flagged():
+    assert check(sku=None, name="Robotics Kits")[1] == ["unknown_product"]
+
+
+def test_plural_that_fits_two_products_is_flagged():
+    twins = [{"id": 1, "sku": "A", "name": "Marker Set", "max_qty": 9},
+             {"id": 2, "sku": "B", "name": "Markers Set", "max_qty": 9}]
+    order = Order(customer_name="Maple Grove Elementary", po_number="PO-1",
+                  order_date="2026-12-01",
+                  items=[Item(sku=None, name="Marker Sets", quantity=1)])
+    issues = validate(order, CUSTOMERS, twins, set(), TODAY)[1]
+    assert [i["code"] for i in issues] == ["unknown_product"]
