@@ -50,7 +50,7 @@
       "type": "n8n-nodes-base.filter",
       "typeVersion": 2.4,
       "position": [
-        -752,
+        -816,
         -16
       ],
       "id": "19899423-3e33-4602-b413-4ad7786c52ba",
@@ -84,7 +84,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        -464,
+        -576,
         -16
       ],
       "id": "14f83377-a62d-44fe-bdab-15a6fbe5b2ed",
@@ -112,17 +112,19 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5,
       "position": [
-        -240,
+        -320,
         -192
       ],
       "id": "8ce0d887-c498-456f-877f-6aee6618fb86",
       "name": "Send file",
+      "retryOnFail": true,
       "credentials": {
         "httpHeaderAuth": {
           "id": "",
           "name": "httpHeaderAuth"
         }
-      }
+      },
+      "onError": "continueErrorOutput"
     },
     {
       "parameters": {
@@ -145,17 +147,19 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5,
       "position": [
-        -240,
+        -304,
         112
       ],
       "id": "cfcb42a0-7a3f-4dd9-981a-1e4cf12e60ba",
       "name": "Send text",
+      "retryOnFail": true,
       "credentials": {
         "httpHeaderAuth": {
           "id": "",
           "name": "httpHeaderAuth"
         }
-      }
+      },
+      "onError": "continueErrorOutput"
     },
     {
       "parameters": {
@@ -194,8 +198,8 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        -16,
-        -192
+        -32,
+        -336
       ],
       "id": "f53b3bfc-22ad-4cbd-a554-e2034b5775f2",
       "name": "Needs a person?"
@@ -219,6 +223,32 @@
       ],
       "id": "ac59db9e-0869-4799-86cd-eef2921f1dfe",
       "name": "Alert",
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "smtp"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fromEmail": "orders@example.com",
+        "toEmail": "reviewer@example.com",
+        "subject": "=Action needed: email not processed",
+        "emailFormat": "text",
+        "text": "=This email could not be processed after several tries.\n\nFrom: {{ $('Email Trigger (IMAP)').item.json.from }}\nSubject: {{ $('Email Trigger (IMAP)').item.json.subject }}\n\nFix the problem, then forward the email to the orders inbox again.",
+        "options": {
+          "appendAttribution": true
+        }
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        32,
+        0
+      ],
+      "id": "50050ff8-5a6b-4048-81cd-772557b2aa1d",
+      "name": "Failure alert",
       "credentials": {
         "smtp": {
           "id": "",
@@ -276,6 +306,13 @@
             "type": "main",
             "index": 0
           }
+        ],
+        [
+          {
+            "node": "Failure alert",
+            "type": "main",
+            "index": 0
+          }
         ]
       ]
     },
@@ -284,6 +321,13 @@
         [
           {
             "node": "Needs a person?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Failure alert",
             "type": "main",
             "index": 0
           }
