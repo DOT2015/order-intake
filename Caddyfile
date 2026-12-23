@@ -1,6 +1,6 @@
-orders.example.com {
+{$DOMAIN} {
     basic_auth {
-        demo PASTE_HASH_HERE
+        {$LOGIN_USER} {$LOGIN_HASH}
     }
     reverse_proxy review:8501
 }
